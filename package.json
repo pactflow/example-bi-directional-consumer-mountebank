@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@anev/ts-mountebank": "1.8.0",
-    "@babel/core": "8.1.8",
+    "@babel/core": "8.1.9",
     "@babel/preset-env": "8.1.5",
     "@pact-foundation/pact-cli": "18.10.10",
     "mkdirp": "3.0.1",
